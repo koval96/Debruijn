@@ -1,0 +1,142 @@
+{
+  "k15": {
+    "raw": {
+      "nodes": 79741,
+      "edges": 79761,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.0018053936134201,
+      "coverage_max": 4.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 1.0,
+      "k1_len_max": 1,
+      "contig_min": 16,
+      "contig_mean": 16.0,
+      "contig_max": 16
+    },
+    "compressed_pre_clean": {
+      "nodes": 37,
+      "edges": 55,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.509090909090909,
+      "coverage_max": 4.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 1448.8363636363636,
+      "k1_len_max": 11431,
+      "contig_min": 16,
+      "contig_mean": 1463.8363636363636,
+      "contig_max": 11446,
+      "contigs_written": 55.0
+    },
+    "input_filtering": {
+      "total": 1.0,
+      "kept": 1.0,
+      "dropped_short": 0.0,
+      "dropped_non_acgt": 0.0
+    }
+  },
+  "k21": {
+    "raw": {
+      "nodes": 79800,
+      "edges": 79803,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.0012029622946506,
+      "coverage_max": 3.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 1.0,
+      "k1_len_max": 1,
+      "contig_min": 22,
+      "contig_mean": 22.0,
+      "contig_max": 22
+    },
+    "compressed_pre_clean": {
+      "nodes": 9,
+      "edges": 12,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.4166666666666667,
+      "coverage_max": 3.0,
+      "k1_len_min": 4,
+      "k1_len_mean": 6650.25,
+      "k1_len_max": 53406,
+      "contig_min": 25,
+      "contig_mean": 6671.25,
+      "contig_max": 53427,
+      "contigs_written": 12.0
+    },
+    "input_filtering": {
+      "total": 1.0,
+      "kept": 1.0,
+      "dropped_short": 0.0,
+      "dropped_non_acgt": 0.0
+    }
+  },
+  "k31": {
+    "raw": {
+      "nodes": 79816,
+      "edges": 79817,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.000902063470188,
+      "coverage_max": 3.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 1.0,
+      "k1_len_max": 1,
+      "contig_min": 32,
+      "contig_mean": 32.0,
+      "contig_max": 32
+    },
+    "compressed_pre_clean": {
+      "nodes": 6,
+      "edges": 7,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.5714285714285714,
+      "coverage_max": 3.0,
+      "k1_len_min": 8,
+      "k1_len_mean": 11402.42857142857,
+      "k1_len_max": 66563,
+      "contig_min": 39,
+      "contig_mean": 11433.42857142857,
+      "contig_max": 66594,
+      "contigs_written": 7.0
+    },
+    "input_filtering": {
+      "total": 1.0,
+      "kept": 1.0,
+      "dropped_short": 0.0,
+      "dropped_non_acgt": 0.0
+    }
+  },
+  "k41": {
+    "raw": {
+      "nodes": 79826,
+      "edges": 79827,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.0006514086712517,
+      "coverage_max": 3.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 1.0,
+      "k1_len_max": 1,
+      "contig_min": 42,
+      "contig_mean": 42.0,
+      "contig_max": 42
+    },
+    "compressed_pre_clean": {
+      "nodes": 6,
+      "edges": 7,
+      "coverage_min": 1.0,
+      "coverage_mean": 1.5714285714285714,
+      "coverage_max": 3.0,
+      "k1_len_min": 1,
+      "k1_len_mean": 11403.857142857143,
+      "k1_len_max": 66563,
+      "contig_min": 42,
+      "contig_mean": 11444.857142857143,
+      "contig_max": 66604,
+      "contigs_written": 7.0
+    },
+    "input_filtering": {
+      "total": 1.0,
+      "kept": 1.0,
+      "dropped_short": 0.0,
+      "dropped_non_acgt": 0.0
+    }
+  }
+}
